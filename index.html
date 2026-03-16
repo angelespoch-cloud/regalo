@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Mi Amor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #fffafb; font-family: 'Montserrat', sans-serif; margin: 0; overflow-x: hidden; }
+        .cursive { font-family: 'Dancing Script', cursive; }
+        
+        /* Corazones flotantes */
+        .heart {
+            position: fixed; color: rgba(240, 98, 146, 0.4);
+            font-size: 20px; user-select: none; pointer-events: none;
+            z-index: 0; animation: float 8s linear infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(110vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.7; }
+            90% { opacity: 0.7; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* Estilo tipo Reels */
+        .scroll-container {
+            scroll-snap-type: y mandatory; overflow-y: scroll;
+            height: 100vh; scrollbar-width: none;
+        }
+        .scroll-container::-webkit-scrollbar { display: none; }
+        
+        .slide {
+            scroll-snap-align: start; height: 100vh;
+            display: flex; flex-direction: column;
+            justify-content: center; align-items: center;
+            padding: 20px; text-align: center; position: relative;
+        }
+
+        .photo-frame {
+            width: 90%; max-width: 320px; height: 60%;
+            border-radius: 25px; border: 8px solid white;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            background-size: cover; background-position: center;
+            margin-bottom: 20px;
+        }
+
+        .music-btn {
+            position: fixed; top: 20px; right: 20px; z-index: 100;
+            background: white; border-radius: 50%; padding: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .music-btn:active { transform: scale(0.9); }
+    </style>
+</head>
+<body>
+
+    <!-- MÚSICA DE FONDO (CONFIGURADA CON TU ENLACE DE DROPBOX) -->
+    <audio id="musica" loop preload="auto">
+        <source src="https://www.dropbox.com/scl/fi/qbipg85g2ecf4ei9ienyi/Te-Dar-Mi-Vida-Los-Inquietos-del-Vallenato-Audio.mp3?rlkey=2ex9kzqulpvvucqkzc6i91rhw&st=ouf0ccyz&dl=1" type="audio/mpeg">
+    </audio>
+
+    <div class="music-btn" onclick="tocarMusica()">
+        <span id="music-icon">🎵</span>
+    </div>
+
+    <div class="scroll-container">
+        
+        <!-- PORTADA -->
+        <section class="slide bg-pink-50">
+            <h1 class="cursive text-5xl text-pink-500 mb-4 text-center">¡Feliz Cumpleaños Mi MAY hermosa!</h1>
+            <p class="text-gray-400 tracking-widest uppercase text-sm mb-8">Para el amor de mi vida</p>
+            <div class="text-pink-200 text-4xl mb-12">✨ ❤️ ✨</div>
+            <p class="text-gray-500 italic px-6">"Desliza hacia arriba para ver los recuerdos que guardo en mi corazón..."</p>
+            <p class="text-[10px] mt-4 text-pink-300 font-bold uppercase tracking-widest">(Toca la nota musical para la música)</p>
+            <div class="absolute bottom-8 animate-bounce text-pink-300">↑</div>
+        </section>
+
+        <!-- FOTO 1 -->
+        <section class="slide">
+            <div class="photo-frame" style="background-image: url('https://i.postimg.cc/4dnKKZ7f/Whats-App-Image-2026-03-16-at-07-34-29.jpg');"></div>
+            <h2 class="cursive text-3xl text-pink-600">Nuestro primer día</h2>
+            <p class="text-gray-500 text-xs mt-2 px-8 leading-relaxed text-justify">No me olvidaré del día de nuestro primer beso. Ese momento en el que supe que serías tú, el amor de mi vida. Desde entonces, con cada sonrisa tuya y con cada uno de esos pequeños detalles llenos de tu hermosa locura, haces que me enamore más y más todos los días.</p>
+        </section>
+
+        <!-- FOTO 2 -->
+        <section class="slide">
+            <div class="photo-frame" style="background-image: url('https://i.postimg.cc/wxLL8XJY/Whats-App-Image-2026-03-16-at-07-34-30.jpg');"></div>
+            <h2 class="cursive text-3xl text-pink-600">Tu sonrisa</h2>
+            <p class="text-gray-500 text-xs mt-2 px-8 leading-relaxed text-justify">Tu sonrisa es mi lugar favorito en el mundo, mi bonita, mi May. En ella encuentro la paz de mi corazón, la alegría de mis días y la razón más hermosa para seguir amando cada instante a tu lado.</p>
+        </section>
+
+        <!-- MENSAJE FINAL -->
+        <section class="slide bg-pink-100">
+            <div class="bg-white p-6 rounded-3xl shadow-xl mx-4 overflow-y-auto max-h-[80vh]">
+                <h2 class="cursive text-4xl text-pink-500 mb-4">Te amo</h2>
+                <p class="text-gray-600 text-xs leading-relaxed text-justify mb-4">
+                    Gracias por compartir tu vida conmigo. Gracias por permitirme caminar a tu lado, por cada momento, cada abrazo y cada sonrisa que me regalas. Espero que este nuevo año de tu vida esté lleno de sueños cumplidos, de felicidad infinita y de muchísimos besos que nos recuerden cuánto nos amamos.
+                </p>
+                <p class="text-gray-600 text-xs leading-relaxed text-justify">
+                    Pero sobre todo, gracias por haberme elegido, por dejarme ser parte de tu vida y de tu corazón. No sabes lo afortunado que me siento de tenerte. Mi bonita, mi May….
+                </p>
+                <div class="mt-6 text-xl">🎂 🥂 💖</div>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        function crearCorazon() {
+            const h = document.createElement('div');
+            h.classList.add('heart');
+            h.innerHTML = '❤️';
+            h.style.left = Math.random() * 100 + 'vw';
+            h.style.animationDuration = (Math.random() * 3 + 5) + 's';
+            document.body.appendChild(h);
+            setTimeout(() => h.remove(), 8000);
+        }
+        setInterval(crearCorazon, 700);
+
+        const audio = document.getElementById('musica');
+        const icon = document.getElementById('music-icon');
+        
+        function tocarMusica() {
+            if (audio.paused) {
+                icon.innerHTML = '⌛'; 
+                
+                audio.play().then(() => {
+                    icon.innerHTML = '⏸️';
+                }).catch(error => {
+                    console.error("Error al reproducir audio:", error);
+                    icon.innerHTML = '❌'; 
+                    setTimeout(() => { icon.innerHTML = '🎵'; }, 2000);
+                });
+            } else {
+                audio.pause();
+                icon.innerHTML = '🎵';
+            }
+        }
+    </script>
+</body>
+</html>
